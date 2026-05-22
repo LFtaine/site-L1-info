@@ -1,0 +1,14 @@
+
+
+transitions et animations : w3schools
+
+polices: dafont.com
+
+
+https://www.france.tv/info/un-jour-une-question/saison-8/4549222-c-est-quoi-la-mythologie.html
+
+flaticon pour les barres de menu
+
+mdn web docs pour les variables css
+
+frise de la page grecque: https://codepen.io/pranjal-goswami/pen/RNdpOP

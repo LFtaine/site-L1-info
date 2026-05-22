@@ -1,0 +1,157 @@
+/*Page principale*/
+
+:root{
+
+    --main-color:rgb(29, 54, 122);
+    --second-color:rgb(54, 73, 97);
+}
+
+
+html{
+    background: linear-gradient( rgb(69, 72, 75),rgb(255, 255, 255) );
+}
+
+body{
+    color: rgb(255, 255, 255);
+}
+
+
+h1{
+    color: rgb(44, 59, 146);
+    text-shadow: 0 0 15px white;
+}
+
+h2{
+    color: black;
+    
+    box-shadow: 1px 10px 15px black ;
+    background-image: linear-gradient(to right,white,rgb(254, 238, 227),rgb(250, 206, 175),rgb(255, 207, 164) );
+}
+
+
+
+.large{
+    box-shadow: -1px 5px 15px rgb(255, 255, 255);
+
+}
+
+
+.frise li::before {
+
+    border: 8px solid rgb(185, 199, 236);
+
+    background: var(--main-color);
+
+}
+
+
+
+
+.droite li::after{
+    color:rgb(255,123,0);
+}
+
+
+.droite a,footer{
+    color:var(--main-color);
+}
+
+.droite li{
+    text-decoration: underline dotted ;
+    text-decoration-color: grey;
+ 
+}
+
+article, main aside{
+    background-color:rgb(0, 0, 0) ;
+}
+
+
+
+
+p{
+    font-size: 15pt;
+}
+
+
+article:not(.large),main aside{
+
+    border: 2px solid var(--main-color);
+}
+
+
+
+
+main aside a{
+    color: rgb(0, 21, 255);
+
+}
+
+.texte{
+    color: rgb(11, 96, 149);
+}
+
+.details, .date{
+    color:rgb(255, 255, 255);
+}
+
+
+footer{
+
+    border-top: 1px solid rgb(57,57,57);
+
+    background-color: rgb(24, 24, 24);
+
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+}
+
+
+#sources a{
+
+    filter: invert(100);
+}
+
+
+
+
+header{
+    background-color: var(--main-color);
+} 
+
+
+
+
+#navbar li{
+    box-shadow: -5px 10px 15px rgb(0, 38, 255) ;
+}
+
+/*Menu sur le coté*/
+
+
+#menu{
+    color: white;
+
+}
+
+
+#menu:hover{
+    background-color: rgb(24, 24, 24)  ;
+}
+
+
+
+#menu:hover li:hover{
+    text-shadow: 0px 0px 15px rgb(255, 255, 255);
+    border: 1px solid white;
+}
+
+
+
+img, h2{
+    filter: invert(100);
+}
+
+figure img{
+    filter: revert;
+}

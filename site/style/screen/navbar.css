@@ -1,0 +1,159 @@
+/*Définition des polices:*/
+@font-face{
+    font-family: grec;
+    src:url("../font/grec.woff");
+}
+
+@font-face{
+    font-family: jap;
+    src:url("../font/jap.woff");
+}
+
+@font-face{ 
+    font-family: egypt;
+    src:url("../font/egypt.woff");
+}
+
+@font-face{
+    font-family: nord;
+    src: url("../font/nord.woff");
+}
+
+
+
+@keyframes navbar{
+    from{
+        left: -2500px;
+        background-color: rgb(219, 219, 219);
+    }
+
+    to{
+        left: 0px;
+        background-color: var(--main-color);
+    }
+}
+
+
+#grec{
+    font-family: grec;
+    color: rgb(36, 195, 4);
+    padding-top: 0.5em;
+    
+    background-image: url("../medias/img/grec.jpeg");
+    background-position-x: 50%;
+    background-position-y: 50%;
+
+}
+
+#jap{
+    font-family:jap;
+    font-size: 14pt;
+    padding-top: 0;
+    
+    color:rgb(255, 0, 247);
+    background-image: url("../medias/img/japon.jpeg");
+}
+ 
+#egypt{
+    font-family: egypt;
+    padding-top: 0.2em;
+    color: rgb(255, 242, 0);
+    background-image: url("../medias/img/egypt.png"); 
+}
+
+
+#nord{
+    font-family: nord;
+    color: rgb(138, 228, 255);
+    padding-top: 0.2em;
+    background-image: url("../medias/img/nord.jpeg");
+}
+
+
+
+
+
+
+header{
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+
+    background-color: var(--main-color);
+    z-index: 1;
+    height: fit-content;
+
+    animation-name: navbar;
+    animation-duration: 1.5s;
+
+
+    border-bottom: 2px solid var(--second-color);
+    opacity: 95%;
+}
+
+
+.navbar ul{
+    text-shadow: -1px 5px 5px black ;
+    display:grid;
+
+    justify-content: center;
+
+    grid-template-columns: 8em 8em 8em 8em ;
+     
+    grid-template-rows: 3em;
+    gap: 1em;
+
+    padding: 0;
+    
+}
+
+
+
+/* J'utilise la propriété "scale" qui n'est pas reconnue par le validateur de W3C
+ mais qui m'a été donnée par un professeur*/
+
+
+.navbar li{
+    max-width: 130px;
+    border-radius: 13px;
+    transition: all 500ms;
+    background-size: 150%;
+
+    box-shadow: -5px 10px 25px rgb(0, 0, 0) ;
+
+    
+}
+
+
+
+.navbar:hover li:hover {
+    scale: 1.5;
+    border: 3px solid;
+    
+}
+
+.navbar:hover li:not(:hover) {
+    scale: 0.55;
+    filter: blur(2px);
+}
+
+@media (max-width:600px){
+
+    .navbar ul{
+
+
+        grid-template-columns: 8em 8em  ;
+        
+        grid-template-rows: 3em 3em;
+    }
+
+
+
+
+    .navbar li{
+        scale: 0.55;
+    }
+
+
+}

@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="fr">
+	
+	<head>
+		<meta charset="UTF-8"/>
+		<meta name="author" content="fontain242" />
+
+
+        <link rel="stylesheet"  href="../../style/screen/screen.css">
+        <link rel="stylesheet"  href="../../style/screen/navbar.css">
+
+		<title>Contact</title>
+
+	</head>
+
+
+    <body>
+        
+        <aside id="menu">
+            <img src="../../style/medias/img/barre-de-menu.png" alt="traits">
+
+            <ul>
+                <li>
+                    <a href="sources.html">Mes sources</a>
+                </li>
+
+                <li>
+                    <a href="#">Passer au mode chaud</a> 
+                </li>
+
+                <li>
+                    <a href="../sombre/contact-s.html">Passer au mode froid</a> 
+                </li>
+                
+            </ul>
+
+        </aside>
+
+
+    <header> 
+        <nav class="navbar">
+            <ul>
+                <li id="grec">
+                    
+                    <a href="grecque-s.html">
+                        
+                        Mythologie Grecque
+                    </a>
+                </li>
+                
+                <li id="nord">
+                    <a href="nord.html">
+                        Mythologie Nordique
+                    </a>
+                </li>
+                
+                <li id="egypt">
+                    <a href="egypt.html">
+                        Mythologie Egyptienne
+                    </a>
+                </li>
+
+                <li id="jap">
+                    <a href="jap.html">
+                        Mythologie Japonaise
+                    </a>
+                </li>
+
+            </ul>
+        </nav> 
+    </header>
+
+    <aside class="logo">
+
+        <a href="../../accueil.html"><img src="../../style/medias/img/logoaccueil.jpeg" alt="logoaccueil"></a>
+    </aside>
+
+<main>
+    <h1>
+        Contactez-nous
+    </h1>
+
+    <form action="https://ensweb.unicaen.fr/TW1/tp/form-widgets/enonce/recup.php" method="POST"  class="large">
+        <fieldset>
+            <legend>Qui êtes-vous ?</legend>
+
+             
+
+            <label>
+                Votre pseudo (obligatoire) :
+                <input type="text" required  name="prenom" >
+            </label>
+
+              
+
+            <label>
+                Votre Nom de famille (obligatoire) :
+                <input type="text" required  name="nom" >
+            </label>
+
+              
+        </fieldset>
+
+        <fieldset>
+            <legend>Pour vous contacter</legend>
+             
+            <label>
+                Votre email :
+                <input type="text" required  name="adresse-email" placeholder="exemple@gmail.com">
+            </label>
+
+              
+
+            <label 	>
+                Votre page web personelle(ou insta, twitter, facebook...):
+                <input type="text" size="50" name="lien" placeholder="https://example.com">
+            </label>
+
+              
+
+            <label>
+                Votre numéro de téléphone (obligatoire, sans espaces) :
+                <input type="text" minlength="10" required maxlength="10" name="telephone" placeholder="0612345678" >
+            </label>
+
+
+            
+            
+
+        </fieldset>
+        <fieldset>
+
+            <legend>Quelques statistiques</legend>
+            
+              
+
+            <label>
+                Date de naissance:
+                <input type="date" name="naissance">
+            </label>
+
+              
+            <label>
+                Votre couleur préférée:
+                <input type="color" name="couleur">
+            </label>
+
+            <fieldset>
+                <legend>Cochez les mythologies que vous connaissiez déjà:</legend>
+                <ul>
+                    <li>
+                        <label>
+                            Mythologie Grecque
+
+                            <input type="checkbox" name="grecque">
+                    
+                        </label>
+                    </li>
+                    <li>
+                        <label>
+                            Mythologie Égyptienne
+
+                            <input type="checkbox" name="Égyptienne">
+                    
+                        </label>
+                    </li>
+                    <li>
+                        <label>
+                            Mythologie Japonaise
+
+                            <input type="checkbox" name="Japonaise">
+                    
+                        </label>
+                    </li>
+                    <li>
+                        <label>
+                            Mythologie Nordique
+
+                            <input type="checkbox" name="Nordique">
+                    
+                        </label>
+                    </li>
+                    <li>
+                        <label>
+                            Autre Mythologie
+
+                            <input type="checkbox" name="autre">
+                    
+                        </label>
+                    </li>
+                    
+
+                </ul>
+            </fieldset>
+
+        
+        </fieldset>
+
+        <fieldset>
+            <legend>Informations complémentaires</legend>
+            <fieldset>
+                <legend>Comment êtes-vous tombé sur ce site ?</legend>
+                <label><input type="radio" value="prof" name="site" /> Je le note en tant que professeur</label>
+                <label><input type="radio" value="recherche" name="site" /> En cherchant des informations sur les différentes mythologies</label>
+                <label><input type="radio" value="ami" name="site" /> Un ami me l'a recommandé</label>
+                <label><input type="radio" value="autre" name="site" /> Autre</label>
+            </fieldset>
+
+            <label>
+                Votre Dieu préféré
+                <select name="pref">
+                    <optgroup label="Mythologie Grecque">
+                    <option value="zeus">Zeus</option>
+                    <option value="poseidon">Poseidon</option>
+                    <option value="hades">Hades</option>
+                </optgroup>
+
+                <optgroup label="Mythologie Nordique">
+                    <option value="odin">Odin</option>
+                    <option value="thor">Thor</option>
+                    <option value="loki">Loki</option>
+                </optgroup>
+
+                <optgroup label="Mythologie Égyptienne">
+                    <option value="ra">Ra</option>
+                    <option value="anubis">Anubis</option>
+                    <option value="osiris">Osiris</option>
+                </optgroup>
+
+                <optgroup label="Mythologie Japonaise">
+                    <option value="amaterasu">Amaterasu</option>
+                    <option value="susanoo">Susanoo</option>
+                    <option value="izanagi">Izanagi</option>
+                </optgroup>
+
+                </select>
+            </label>
+
+              
+            <label>
+                SI vous avez un commentaire à laisser:
+                 
+                <textarea cols="30" rows="5" name="multi" placeholder="J'ai adoré ce site"></textarea>
+            </label>
+
+            
+            <label>
+                Pour finir, quelle note mérite mon site ?
+                <input type="number" min="0" max="20" value="19.5" step="0.5" name="note">
+            </label>
+
+        </fieldset>
+
+         
+        <input type="submit"  value="J'ai fini">
+    </form>
+
+
+</main>
+
+</body>
+
+</html>
+
+
+
+
+
